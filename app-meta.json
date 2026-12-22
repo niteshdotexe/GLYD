@@ -1,0 +1,32 @@
+{
+  "name": "GLYD",
+  "fullName": "GLYD \u2014 Touchless Web OS",
+  "version": "2.0.0",
+  "storageKey": "glyd_touchless_os_state_v2",
+  "exportFilename": "glyd-magic-pad.png",
+  "aiOpponent": "GLYD AI",
+  "defaultSessionSeconds": 5280,
+  "simulationShortcuts": {
+    "aim": "Mouse",
+    "pinch": "Click",
+    "blink": "Space",
+    "fist": "F",
+    "openPalm": "O",
+    "peace": "V",
+    "thumbsUp": "T"
+  },
+  "modules": [
+    "Home",
+    "Lab",
+    "Arcade",
+    "Training",
+    "Settings"
+  ],
+  "games": [
+    "Dino",
+    "Balloon Darts",
+    "Chop",
+    "Glide",
+    "Duel"
+  ]
+}
